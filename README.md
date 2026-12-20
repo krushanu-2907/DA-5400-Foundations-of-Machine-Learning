@@ -6,7 +6,7 @@ This repository contains all the material related to the course DA 5400 Foundati
 | Assignment | Description |
 | --- | --- |
 | 1 | PCA, Kernel PCA, K-Means and Spectral Clustering |
-| 2 | EM Algorithm for Bernoulli Mixture Models, K-Means, and Linear and Ridge Regression using Gradient Descent |
+| 2 | EM Algorithm for Bernoulli Mixture Models, K-Means, and Linear and Ridge Regression |
 | 3 | Spam/Ham Classifier using Logistic Regression and Gaussian Naive Bayes |
 
 
